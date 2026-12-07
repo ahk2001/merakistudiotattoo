@@ -768,7 +768,7 @@ button {
 
 .hero-bg {
   position: fixed;
-  inset: -1.5%;
+  inset: -4%;
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
@@ -847,10 +847,10 @@ html.is-safari .hero-layer-echo {
 
 @keyframes heroBreath {
   0% {
-    transform: scale(1) translate3d(0, 0, 0);
+    transform: scale(1.02) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.03) translate3d(0, 0, 0);
+    transform: scale(1.05) translate3d(0, 0, 0);
   }
 }
 
