@@ -768,7 +768,7 @@ button {
 
 .hero-bg {
   position: fixed;
-  inset: -4%;
+  inset: -1.5%;
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
@@ -790,12 +790,12 @@ button {
   inset: 0;
   background-image: var(--hero-bg-image);
   background-size: cover;
-  background-position: center center;
+  background-position: center top;
   background-repeat: no-repeat;
 }
 
 .hero-layer-base {
-  filter: brightness(1.06) contrast(1.06);
+  filter: brightness(0.76) contrast(1.08);
   animation: heroBreath 11s ease-in-out infinite alternate;
   will-change: transform;
 }
@@ -838,7 +838,7 @@ html.is-safari .hero-layer {
 }
 
 html.is-safari .hero-layer-base {
-  filter: brightness(1.06) contrast(1.06);
+  filter: brightness(0.76) contrast(1.08);
 }
 
 html.is-safari .hero-layer-echo {
@@ -847,10 +847,10 @@ html.is-safari .hero-layer-echo {
 
 @keyframes heroBreath {
   0% {
-    transform: scale(1.03) translate3d(0, 0, 0);
+    transform: scale(1) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.08) translate3d(0, -6px, 0);
+    transform: scale(1.03) translate3d(0, 0, 0);
   }
 }
 
@@ -897,9 +897,9 @@ html.is-safari .hero-layer-echo {
     var(--gradient-hero),
     linear-gradient(
       180deg,
-      rgba(10, 10, 10, 0.12) 0%,
-      rgba(10, 10, 10, 0.04) 55%,
-      rgba(10, 10, 10, 0.72) 100%
+      rgba(10, 10, 10, 0.34) 0%,
+      rgba(10, 10, 10, 0.22) 50%,
+      rgba(10, 10, 10, 0.82) 100%
     );
 }
 
