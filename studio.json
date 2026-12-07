@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "MERAKI",
+    "tagline": "Studio Tattoo",
+    "city": "Motril",
+    "neighborhood": "Centro",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "MERAKI Studio Tattoo — Estudio de Tatuajes en Motril (Granada)",
+    "description": "MERAKI Studio Tattoo en Motril (Granada). Estudio de Mary Espín especializado en Fine Line, Microrealismo de mascotas, Lettering y tatuaje ornamental bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34677767119",
+    "phone_display": "+34 677 767 119",
+    "instagram_handle": "meraki.studiotattoo",
+    "instagram_url": "https://www.instagram.com/meraki.studiotattoo/",
+    "address": "Calle Marqués de Vistabella, 1 · 18600 Motril, Granada",
+    "schedule": "Lunes a Sábado · Con cita previa",
+    "maps_query": "MERAKI Studio Tattoo Mary Espin, Calle Marques de Vistabella 1, Motril, Granada",
+    "whatsapp_default_msg": "Hola MERAKI Studio Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "MERAKI Studio Tattoo · Mary Espín",
+    "legal_address": "Calle Marqués de Vistabella, 1, 18600 Motril, Granada, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.jpg"
+  },
+  "works_section": {
+    "statement_html": "Cada trazo un ritual. <span>Microrealismo y línea fina</span> ejecutados con mimo, precisión y detalle <span>en tu piel.</span>",
+    "items": [
+      {
+        "video": "assets/videos/tattoo-01.mp4",
+        "alt": "Composición en columna vertebral de ángel, Creación de Adán, fases lunares y balanza en línea fina",
+        "title": "Composición astral",
+        "category": "fineline",
+        "artist": "Mary Espín",
+        "style_label": "Fine Line · Microrealismo",
+        "year": "2026",
+        "caption": "FINE LINE / MARY ESPÍN · ESPALDA COMPLETA · COMPOSICIÓN SIMBÓLICA Y MICRODETALLE"
+      },
+      {
+        "video": "assets/videos/tattoo-02.mp4",
+        "alt": "Tatuaje microrealista de perrito con flores naranjas en brazo",
+        "title": "Retrato con flores",
+        "category": "microrealismo",
+        "artist": "Mary Espín",
+        "style_label": "Microrealismo · Color",
+        "year": "2026",
+        "caption": "MICROREALISMO / MARY ESPÍN · BRAZO · RETRATO DE MASCOTA CON TOQUES DE COLOR"
+      },
+      {
+        "video": "assets/videos/tattoo-03.mp4",
+        "alt": "Tatuaje de pez koi en línea fina y puntillismo sobre el codo y antebrazo",
+        "title": "Koi en movimiento",
+        "category": "fineline",
+        "artist": "Mary Espín",
+        "style_label": "Fine Line · Dotwork",
+        "year": "2025",
+        "caption": "FINE LINE / MARY ESPÍN · BRAZO · TRAZO FINO CON SOMBREADO EN PUNTILLISMO"
+      },
+      {
+        "video": "assets/videos/tattoo-04.mp4",
+        "alt": "Doble retrato microrealista de mascotas enmarcado en triángulos geométricos",
+        "title": "Doble retrato geométrico",
+        "category": "microrealismo",
+        "artist": "Mary Espín",
+        "style_label": "Microrealismo · Geométrico",
+        "year": "2025",
+        "caption": "MICROREALISMO / MARY ESPÍN · BRAZO · RETRATO DUAL EN MARCO GEOMÉTRICO"
+      },
+      {
+        "video": "assets/videos/tattoo-05.mp4",
+        "alt": "Tatuaje minimalista de peregrinos del Camino de Santiago, concha y flecha en antebrazo",
+        "title": "Camino de Santiago",
+        "category": "fineline",
+        "artist": "Mary Espín",
+        "style_label": "Fine Line · Minimalista",
+        "year": "2025",
+        "caption": "FINE LINE / MARY ESPÍN · ANTEBRAZO · PIEZA MINIMALISTA DE TRAZO LIMPIO"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Fundadora & Tatuadora",
+    "name": "Mary Espín",
+    "specialty": "Fine Line & Microrealismo",
+    "image": "assets/images/artist-mary.png",
+    "alt": "Mary Espín tatuando en MERAKI Studio Tattoo"
+  },
+  "showcase": {
+    "eyebrow": "Archivo del estudio · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Retrato microrealista en línea fina de perro podenco sobre piel",
+        "tab_title": "Retrato de podenco",
+        "tab_subtitle": "Microrealismo · Mary Espín",
+        "stage_title": "Retrato microrealista en grises",
+        "desc": "Retrato de mascota trabajado con agujas finas y veladuras suaves para capturar la expresión natural de la mirada y la textura del pelaje sin saturar la piel.",
+        "artist": "Mary Espín",
+        "zone": "Brazo / Pierna",
+        "duration": "3,5 horas · 1 sesión",
+        "style": "Microrealismo"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje microrealista a color de cachorro Yorkshire junto al perro real",
+        "tab_title": "Yorkshire a color",
+        "tab_subtitle": "Microrealismo Color · Mary Espín",
+        "stage_title": "Microrealismo a color de mascota",
+        "desc": "Miniatura hiperdetallada en color que reproduce los tonos cálidos y el brillo característico de los ojos y el pelo del cachorro en un formato delicado.",
+        "artist": "Mary Espín",
+        "zone": "Antebrazo",
+        "duration": "4 horas · 1 sesión",
+        "style": "Microrealismo Color"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje de caligrafía fina Made to Love en el lateral de la cadera",
+        "tab_title": "Made to Love",
+        "tab_subtitle": "Caligrafía Fine Line · Mary Espín",
+        "stage_title": "Lettering fino en cadera",
+        "desc": "Caligrafía personalizada de trazos fluidos y florituras finas adaptadas a la anatomía de la cadera, equilibrando grosor y ligereza.",
+        "artist": "Mary Espín",
+        "zone": "Cadera lateral",
+        "duration": "1,5 horas · 1 sesión",
+        "style": "Fine Line"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje ornamental fino en la columna vertebral con luna, sol y concha",
+        "tab_title": "Ornamental en columna",
+        "tab_subtitle": "Fine Line · Mary Espín",
+        "stage_title": "Línea ornamental en espalda",
+        "desc": "Composición vertical alineada sobre la columna vertebral que une luna creciente, sol, ola y concha en un trazo delicado y armonioso.",
+        "artist": "Mary Espín",
+        "zone": "Columna vertebral",
+        "duration": "2,5 horas · 1 sesión",
+        "style": "Fine Line"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato cercano, la higiene del estudio y el detalle de cada pieza.",
+    "items": [
+      {
+        "quote": "\"Me tatué el retrato de mi perrita con Mary y parece una fotografía viva. Tiene una mano increíble para el detalle.\"",
+        "detail": "El estudio es precioso, súper limpio y te hace sentir cómoda desde el primer minuto.",
+        "author": "Laura Morales",
+        "initials": "LM",
+        "style": "Microrealismo"
+      },
+      {
+        "quote": "\"Buscaba una línea muy fina y delicada en la espalda y Mary clavó el diseño exactamente como lo imaginaba.\"",
+        "detail": "Te asesora con mucha paciencia sobre tamaño y colocación para que el tatuaje envejezca perfecto.",
+        "author": "Paula Sánchez",
+        "initials": "PS",
+        "style": "Fine Line"
+      },
+      {
+        "quote": "\"Trato de diez, profesionalidad absoluta y un ambiente tranquilo que quita todos los nervios.\"",
+        "detail": "Cuidó cada milímetro del lettering y el resultado curado quedó impecable. Sin duda volveré.",
+        "author": "Andrea Martín",
+        "initials": "AM",
+        "style": "Lettering"
+      },
+      {
+        "quote": "\"Todo el material precintado, higiene impecable y una atención personalizada de principio a fin.\"",
+        "detail": "Presupuesto claro por WhatsApp y seguimiento completo durante toda la curación.",
+        "author": "Javier Ruiz",
+        "initials": "JR",
+        "style": "Fine Line"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo reservo cita en MERAKI Studio Tattoo?",
+      "answer": "Escríbenos por WhatsApp contándonos tu idea, la zona del cuerpo, el tamaño aproximado en centímetros y si tienes alguna imagen de referencia. Valoraremos el diseño y bloquearemos tu cita con una señal que se descuenta del precio final."
+    },
+    {
+      "question": "¿Qué estilos realiza Mary Espín principalmente?",
+      "answer": "Somos especialistas en Fine Line (línea fina), Microrealismo —especialmente retratos de mascotas—, composiciones ornamentales delicadas, puntillismo y lettering personalizado."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al finalizar la sesión protegemos la pieza y te explicamos paso a paso la rutina de curación: lavado suave con jabón neutro, hidratación ligera, evitar sol directo, piscina o mar durante las dos primeras semanas y no retirar las pieles."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima es de 18 años cumplidos presentando documento de identidad en vigor el día de la cita, conforme a la normativa sanitaria vigente en Andalucía."
+    },
+    {
+      "question": "¿Puedo pedir un diseño personalizado o retrato de mi mascota?",
+      "answer": "Sí. Envíanos por WhatsApp varias fotos con buena luz de tu mascota o referencias de tu idea y prepararemos una composición adaptada a tu anatomía."
+    }
+  ],
+  "triage": {
+    "styles": ["Fine Line", "Microrealismo", "Mascotas", "Ornamental", "Lettering", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana", "default": false },
+      { "label": "Tarde", "value": "Tarde", "default": false }
+    ]
+  }
+}

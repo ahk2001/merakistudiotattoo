@@ -1,0 +1,9 @@
+# Arquivos brutos locais e anotações
+_source/
+info.txt
+
+# Vercel / Sistema
+.vercel
+.DS_Store
+Thumbs.db
+desktop.ini
